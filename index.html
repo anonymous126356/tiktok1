@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TikTok Güvenlik Eğitimi</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #101010;
+  color: white;
+  font-family: Arial, sans-serif;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+}
+.card {
+  background: #202020;
+  padding: 30px;
+  border-radius: 18px;
+  width: min(90%, 360px);
+  text-align: center;
+}
+.logo {
+  font-size: 38px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+input, button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 14px;
+  border-radius: 8px;
+  border: none;
+  font-size: 15px;
+}
+input { background: #333; color: white; }
+button {
+  background: #fe2c55;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+.notice {
+  color: #aaa;
+  font-size: 13px;
+  line-height: 1.5;
+  margin-top: 20px;
+}
+#result {
+  color: #69e6a6;
+  margin-top: 15px;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="logo">♪ TikTok</div>
+  <h2>Güvenlik Eğitim Simülasyonu</h2>
+  <p>Örnek giriş ekranı</p>
+
+  <input placeholder="Örnek kullanıcı adı" autocomplete="off">
+  <input placeholder="Gerçek şifre girme!" disabled>
+  <button onclick="showMessage()">Demo girişini dene</button>
+
+  <div id="result"></div>
+
+  <p class="notice">
+    Bu resmi TikTok sitesi değildir.
+    Gerçek hesap bilgileri istenmez veya kaydedilmez.
+    Bu sayfa phishing farkındalık eğitimi içindir.
+  </p>
+</div>
+
+<script>
+function showMessage() {
+  document.getElementById("result").textContent =
+    "Eğitim demosu! Şüpheli giriş sayfalarına güvenme.";
+}
+</script>
+</body>
+</html>
